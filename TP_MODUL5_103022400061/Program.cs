@@ -4,8 +4,12 @@ class Program
 {
     static void Main(string[] args)
     {
+        
         HaloGeneric halo = new HaloGeneric();
-        // Ganti "Praktikan" dengan nama panggilanmu
-        halo.SapaUser<string>("Praktikan");
+        halo.SapaUser<string>("Hilmy Rafi");
+
+        
+        DataGeneric<string> dataNIM = new DataGeneric<string>("13022400061");
+        dataNIM.PrintData();
     }
 }
